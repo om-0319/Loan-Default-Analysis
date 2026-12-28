@@ -32,6 +32,5 @@ This project evaluates a lending portfolio by tracking total loan amounts, defau
 - Microsoft Power BI Desktop (DAX, TMDL, interactive visuals)
 
 ## Files
-- `*.pbix` — Power BI report file
 - `P1.png`, `P2.png`, `P3.png` — Dashboard previews
 ```[cite: 1, 2, 3]
